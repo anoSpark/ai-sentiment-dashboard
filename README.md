@@ -1,12 +1,8 @@
-- Capstone Write Up -
-
-Part C:
-
 1. Application Links:
 
     * Live Web Application Hosting URL: https://d424-software-engineering-capstone-w1ox.onrender.com/
     
-    * GitLab Repository URL: https://gitlab.com/wgu-gitlab-environment/student-repos/jcoll137/d424-software-engineering-capstone/-/tree/working_branch?ref_type=heads
+    * GitLab Repository URL: [https://gitlab.com/wgu-gitlab-environment/student-repos/jcoll137/d424-software-engineering-capstone/-/tree/working_branch?ref_type=heads](https://github.com/anoSpark/ai-sentiment-dashboard)
 
 2.  User Guide:
 
