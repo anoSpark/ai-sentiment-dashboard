@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Sentiment Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Customer Sentiment Dashboard</h1>
+            <button id="reportBtn" onclick="generateReport()">Generate CSV Report</button>
+        </header>
+
+        <section class="controls">
+            <form id="reviewForm">
+                <h3>Log a New Review</h3>
+                <input type="text" id="customerName" placeholder="Customer Name" required>
+                <textarea id="reviewText" placeholder="Paste the customer's review here..." required></textarea>
+                <button type="submit">Submit Data</button>
+            </form>
+
+            <div class="search-box">
+                <h3>Search Records</h3>
+                <input type="text" id="searchInput" onkeyup="searchTable()" placeholder="Search by name, sentiment, or keyword...">
+            </div>
+        </section>
+
+        <section class="data-view">
+            <table id="dataTable">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Date</th>
+                        <th>Customer</th>
+                        <th>Review Text</th>
+                        <th>AI Sentiment</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="tableBody">
+                    </tbody>
+            </table>
+        </section>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
